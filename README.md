@@ -18,7 +18,7 @@ I build software across web applications, APIs, databases, and systems through c
 
 - **aLinha**: security-compliance platform for Portuguese SMEs (NIS2, GDPR, AI Act). Owned the Assessment plugin and built compliance rules and the AI legal assistant. `Kotlin` `Spring Boot` `React` `TypeScript` `Python` `Docker` · [Code](https://github.com/PEI-aLinha/alinha) · [Microsite](https://pei-alinha.github.io/)
 - **OmniCampus**: campus e-bike service with reservations, rental plans and fleet telemetry. DevOps Master for the team, focused on CI, deployment and observability. `Java` `Spring Boot` `React` `PostgreSQL` `MQTT` `Docker` · [Code](https://github.com/OmniCampus/OmniCampus)
-- **HoopStats**: personal, local-first basketball stats app that turns game footage into per-player and team stats. Built the tracking pipeline, API, review flow and web UI. `Python` `FastAPI` `SQLite` `OpenCV` `YOLO` · [Code](https://github.com/afonsosantos11/hoopstats)
+- **HoopStats**: turns game footage into per-player and team basketball stats. `Python` `FastAPI` `SQLite` `YOLO` · [Code](https://github.com/afonsosantos11/hoopstats)
 
 ## Experience & education
 
