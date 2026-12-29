@@ -25,5 +25,3 @@ I build software across web applications, APIs, databases, and systems through c
 **Summer Internship, Altice Labs · DevOps team** · Aug 2026: hardened a product Linux user by replacing sudo rules with more restrictive polkit rules.
 
 **Bachelor's in Software Engineering, University of Aveiro** · Sep 2024 - Present
-
-**Core stack:** Java · Spring Boot · Python · PostgreSQL · Docker · Linux
