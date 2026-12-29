@@ -6,7 +6,7 @@ Software Engineering student at the University of Aveiro, Portugal
 
 **Open to software engineering internships and junior roles from Jun 2027**
 
-[Portfolio](https://afonsosantos11.github.io) · [CV](https://afonsosantos11.github.io/main.pdf) · [LinkedIn](https://www.linkedin.com/in/afonso-santos-95130b459/) · [Email](mailto:afonso.sardo@ua.pt)
+[Portfolio](https://afonsosantos11.github.io) · [CV](https://afonsosantos11.github.io/main.pdf) · [LinkedIn](https://www.linkedin.com/in/afonsossantos) · [Email](mailto:afonso.sardo@ua.pt)
 
 </div>
 
